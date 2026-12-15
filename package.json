@@ -1,0 +1,17 @@
+{
+  "description": "Civilian disaster resilience prototype: simple language need to structured spatial query, nearby help, cited guidance, sources and uncertainty.",
+  "name": "safeearth-geoagent",
+  "private": true,
+  "scripts": {
+    "backend": "python3 -m backend.app",
+    "frontend": "npm --prefix frontend run dev",
+    "frontend:build": "npm --prefix frontend run build",
+    "frontend:typecheck": "npm --prefix frontend run typecheck",
+    "test": "python3 -m unittest discover -s tests -v",
+    "test:cli": "python3 safeearth.py --test",
+    "frontend:build:static": "npm --prefix frontend run build:static"
+  },
+  "version": "0.1.0",
+  "license": "MIT",
+  "author": "Roshan Ali Khattak"
+}

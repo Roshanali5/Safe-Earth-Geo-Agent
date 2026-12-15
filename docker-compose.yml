@@ -1,0 +1,28 @@
+# Intended deployment shape for later. Not deployed yet, and no public
+# link exists until Roshan approves deployment. See docs/RUNBOOK.md.
+services:
+  backend:
+    image: python:3.12-slim
+    working_dir: /app
+    volumes:
+      - .:/app
+    command: python3 -m backend.app
+    environment:
+      SAFEEARTH_HOST: 0.0.0.0
+      SAFEEARTH_PORT: 8000
+      SAFEEARTH_CORS_ORIGINS: http://localhost:3000
+    ports:
+      - "8000:8000"
+
+  frontend:
+    image: node:22-alpine
+    working_dir: /app/frontend
+    volumes:
+      - .:/app
+    command: sh -c "npm install && npm run build && npm run start"
+    environment:
+      NEXT_PUBLIC_API_BASE: http://localhost:8000
+    ports:
+      - "3000:3000"
+    depends_on:
+      - backend

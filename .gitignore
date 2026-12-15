@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Runtime cache (24-hour nearby-help results)
+cache/
+
+# Node and Next.js
+node_modules/
+.next/
+out/
+*.tsbuildinfo
+.vercel/
+
+# Environment files (keep the example)
+.env
+.env.*
+!.env.example
+frontend/.env.local
+
+# Logs and OS files
+*.log
+.DS_Store
+Thumbs.db
+
+# Test/coverage output
+.coverage
+htmlcov/

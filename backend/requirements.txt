@@ -1,0 +1,4 @@
+# No third-party Python packages are required.
+# The backend runs on the Python 3.10+ standard library only.
+# If the API later moves to FastAPI, list fastapi and uvicorn here and
+# replace backend/app.py only. Agent, services and rag code stay the same.

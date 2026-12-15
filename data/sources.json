@@ -1,0 +1,53 @@
+{
+  "not_connected_yet": [
+    "Official flood extent or early warning feeds",
+    "Copernicus Sentinel flood and damage assessment",
+    "Official shelter capacity and road closure feeds",
+    "Slope and landslide susceptibility layers"
+  ],
+  "rule": "No layer or value without source and date. Unknown is labelled unknown.",
+  "sources": [
+    {
+      "licence": "ODbL, attribution required",
+      "limits": "Place matching can pick the wrong place with a common name. Display name is shown so the user can check.",
+      "name": "OpenStreetMap contributors, via Nominatim",
+      "url": "https://nominatim.openstreetmap.org",
+      "use": "Place name to coordinates (geocoding)"
+    },
+    {
+      "licence": "ODbL, attribution required",
+      "limits": "Data can be incomplete or out of date. Missing data is not proof that help does not exist. Opening hours, phone, capacity and official shelter status are unknown unless tagged.",
+      "name": "OpenStreetMap contributors, via Overpass API",
+      "url": "https://overpass-api.de",
+      "use": "Nearby hospitals, shelters, social facilities, schools, food points"
+    },
+    {
+      "licence": "Free open data, attribution required",
+      "limits": "Point values and model weather, not official warnings. Slope, flood depth and road status are not measured.",
+      "name": "Open-Meteo",
+      "url": "https://open-meteo.com",
+      "use": "Current temperature, rain, snowfall and point elevation"
+    },
+    {
+      "licence": "Summarised in our own words from named public guidance, see each file",
+      "limits": "General guidance only, never live hazard data. Local authority warnings come first.",
+      "name": "Curated guidance knowledge base, agentic/rag/knowledge",
+      "url": "local files in agentic/rag/knowledge",
+      "use": "General safety guidance retrieved with citations"
+    },
+    {
+      "name": "OSRM routing on OpenStreetMap data, FOSSGIS public routers",
+      "url": "https://routing.openstreetmap.de",
+      "use": "Start travel road routes and estimated times for walking, bike/motorcycle and car",
+      "licence": "OpenStreetMap data ODbL, attribution required; public router fair use",
+      "limits": "Times are estimates without live traffic. Road closures and road safety are unknown. Routing failure falls back to a labelled straight-line estimate."
+    },
+    {
+      "name": "Browser geolocation, shared by the user",
+      "url": "device browser permission prompt",
+      "use": "Optional search centre and travel start, only after the user taps Use my location and allows permission",
+      "licence": "User-shared for the search",
+      "limits": "Accuracy varies by device and is shown when available. Exact coordinates are not written to the transparency log. Denied permission falls back to place-name search."
+    }
+  ]
+}
